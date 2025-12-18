@@ -1,0 +1,180 @@
+/* ライトテーマの値を直接指定 */
+body {
+    font-family: 'Arial', sans-serif;
+    margin: 0;
+    padding: 20px;
+    background-color: #f4f7f6; /* ライトテーマの背景色 */
+    color: #333; /* ライトテーマのテキスト色 */
+    display: flex;
+    justify-content: center;
+    align-items: flex-start; /* 上部に寄せる */
+    min-height: 100vh;
+    transition: background-color 0.3s ease, color 0.3s ease;
+    box-sizing: border-box; /* paddingとborderをwidth/heightに含める */
+}
+
+.container {
+    background-color: #ffffff; /* ライトテーマのカード背景色 */
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+    width: 100%;
+    max-width: 500px;
+    box-sizing: border-box;
+    transition: background-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+h1, h2 {
+    color: #333; /* ライトテーマのテキスト色 */
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+/* theme-switch クラスはHTMLから削除されたため不要 */
+
+.input-section, .result-section, .history-section {
+    margin-bottom: 25px;
+    padding: 20px;
+    border: 1px solid #ddd; /* ライトテーマのボーダー色 */
+    border-radius: 8px;
+    background-color: #ffffff; /* ライトテーマのカード背景色 */
+    transition: border-color 0.3s ease, background-color 0.3s ease;
+}
+
+.input-group {
+    margin-bottom: 15px;
+}
+
+.input-group label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: bold;
+}
+
+.input-group input[type="number"] {
+    width: calc(100% - 20px);
+    padding: 10px;
+    border: 1px solid #ddd; /* ライトテーマのボーダー色 */
+    border-radius: 5px;
+    background-color: #ffffff; /* ライトテーマのカード背景色 */
+    color: #333; /* ライトテーマのテキスト色 */
+    font-size: 1em;
+    box-sizing: border-box;
+    transition: border-color 0.3s ease, background-color 0.3s ease, color 0.3s ease;
+}
+
+.input-group input[type="number"]:focus {
+    border-color: #007bff; /* ライトテーマのボタン背景色 */
+    outline: none;
+}
+
+button {
+    display: block;
+    width: 100%;
+    padding: 12px;
+    background-color: #007bff; /* ライトテーマのボタン背景色 */
+    color: #ffffff; /* ライトテーマのボタンテキスト色 */
+    border: none;
+    border-radius: 5px;
+    font-size: 1.1em;
+    cursor: pointer;
+    transition: background-color 0.3s ease, color 0.3s ease;
+    margin-top: 15px; /* ボタンの上に少しスペース */
+}
+
+button:hover {
+    opacity: 0.9;
+}
+
+.result-section p {
+    font-size: 1.1em;
+    margin-bottom: 10px;
+    text-align: center;
+}
+
+.result-section span {
+    font-weight: bold;
+    color: #007bff; /* ライトテーマのボタン背景色 */
+}
+
+#share-btn {
+    margin-top: 20px;
+    background-color: #28a745; /* 共有ボタンの色 */
+}
+
+#share-btn:hover {
+    opacity: 0.9;
+}
+
+.history-section ul {
+    list-style: none;
+    padding: 0;
+    max-height: 200px; /* スクロール可能にする */
+    overflow-y: auto;
+    border: 1px solid #ddd; /* ライトテーマのボーダー色 */
+    border-radius: 5px;
+}
+
+.history-section li {
+    padding: 10px;
+    border-bottom: 1px dashed #ddd; /* ライトテーマのボーダー色 */
+    font-size: 0.95em;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.history-section li:last-child {
+    border-bottom: none;
+}
+
+.history-section li .remove-history-item {
+    background-color: #dc3545;
+    color: white;
+    border: none;
+    border-radius: 3px;
+    padding: 3px 8px;
+    font-size: 0.8em;
+    cursor: pointer;
+    transition: background-color 0.2s;
+    width: auto; /* ボタンの幅をコンテンツに合わせる */
+    margin-top: 0;
+}
+
+.history-section li .remove-history-item:hover {
+    background-color: #c82333;
+}
+
+#clear-history-btn {
+    background-color: #6c757d; /* ライトテーマの履歴クリアボタン色 */
+    margin-top: 15px;
+}
+
+#clear-history-btn:hover {
+    opacity: 0.9;
+}
+
+/* モバイル対応 */
+@media (max-width: 600px) {
+    body {
+        padding: 10px;
+    }
+
+    .container {
+        padding: 15px;
+        box-shadow: none; /* モバイルではシャドウをなくす */
+    }
+
+    h1 {
+        font-size: 1.8em;
+    }
+
+    h2 {
+        font-size: 1.3em;
+    }
+
+    button {
+        padding: 10px;
+        font-size: 1em;
+    }
+}
